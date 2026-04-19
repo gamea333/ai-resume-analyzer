@@ -17,7 +17,7 @@ const Auth = (): React.ReactElement => {
         if (auth.isAuthenticated) {
             navigate('next');
         }
-    }, [auth.isAuthenticated, next]);
+    }, [auth.isAuthenticated,next]);
 
 
     return (
